@@ -111,6 +111,12 @@ else can.
       below for what it does differently on a candidate versus a final tag.
       Edit the notes if a reader who was not in the room needs more context
       than the changelog prose gives.
+- [ ] Leave the relative links alone. GitHub resolves a repo-relative link in
+      a release body against the tag's own tree, so `docs/internal/E-10_versioning.md`
+      in the changelog renders as a link into `blob/vX.Y.Z/`. Rewriting them to
+      absolute URLs is unnecessary, and a URL that points at `main` instead
+      would unpin the reader from what was released. Verified on
+      `v2.0.0-rc.6` and `v2.0.0` by reading `body_html` from the releases API.
 - [ ] Confirm the attached assets match the list below, then publish.
 
 You can dry-run the workflow without tagging anything, from the Actions tab:
