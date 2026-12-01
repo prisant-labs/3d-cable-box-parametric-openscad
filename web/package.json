@@ -13,9 +13,9 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.42.7",
+    "@astrojs/starlight": "^0.43.2",
     "@google/model-viewer": "^4.4.0",
-    "astro": "^7.4.4",
+    "astro": "^7.4.13",
     "sharp": "^0.35.3",
     "three": "^0.183.2"
   }
